@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,59 +10,61 @@
     going to the shop with a friend, your friend myst arrive first with the money then you will poick up items-->
     <script src="app.js" defer></script>
 </head>
+
 <body>
     <header>
         <h1>&#127838 Dough lab - Learn OOP the Tasty Way</h1>
-        <p>Create, knead, rest, stretch and bake Dough while learning pillars of OOp 
+        <p>Create, knead, rest, stretch and bake Dough while learning pillars of OOp
             (Abstraction, Encapsulation, Inheritance and Polymorphism)
         </p>
     </header>
     <main>
-    <!--DOUGH CREATION FORM-->
-    <section class="form-section">
-    <h2>Create a new Dough</h2>
-    <label>Name:
-        <input type="text" id="doughName" />
-    </label>
+        <!--DOUGH CREATION FORM-->
+        <section class="form-section">
+            <h2>Create a new Dough</h2>
+            <label>Name:
+                <input type="text" id="doughName" />
+            </label>
 
-    Flour:
-    <label> 
-        <select id="flourType">
-            <option value="White Bread"> White Bread</option>
-            <option value="Whole Wheat"> Whole Wheat</option>
-            <option value="Pizza"> Pizza</option>
-        </select>
-    </label>
+            Flour:
+            <label>
+                <select id="flourType">
+                    <option value="White Bread"> White Bread</option>
+                    <option value="Whole Wheat"> Whole Wheat</option>
+                    <option value="Pizza"> Pizza</option>
+                </select>
+            </label>
 
-    <label>
-        Hydration:
-        <input type="number" id="hydration" min="50" max="90" value="65" />
-    </label>
+            <label>
+                Hydration:
+                <input type="number" id="hydration" min="50" max="90" value="65" />
+            </label>
 
-    <label>
-        Dough Type:
-        <select id="doughType">
-            <option value="Dough">Basic Dough</option>
-            <option value="Sourdough">Sour Dough</option>
-            <option value="PizzaDough">Pizza Dough</option>
-        </select>
-    </label>
-    <button id="createBtn">Create Dough</button>
-    </section>
+            <label>
+                Dough Type:
+                <select id="doughType">
+                    <option value="Dough">Basic Dough</option>
+                    <option value="Sourdough">Sour Dough</option>
+                    <option value="PizzaDough">Pizza Dough</option>
+                </select>
+            </label>
+            <button id="createBtn">Create Dough</button>
+        </section>
 
-    <!--DOUGH DISPLAY AREA-->
-    <section class="dough-list">
-    <h2>Your Doughs</h2>
-    <ul id="doughContainer"></ul>
-    </section>
+        <!--DOUGH DISPLAY AREA-->
+        <section class="dough-list">
+            <h2>Your Doughs</h2>
+            <ul id="doughContainer"></ul>
+        </section>
 
-    <!--POLYMORPHISM DEMO-->
-    <section class="controls">
-        <button id="bakeAllBtn">Bake All</button>
-        <div id="log"></div>
+        <!--POLYMORPHISM DEMO-->
+        <section class="controls">
+            <button id="bakeAllBtn">Bake All</button>
+            <div id="log"></div>
 
-    </section>
+        </section>
     </main>
-    
+
 </body>
+
 </html>

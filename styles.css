@@ -1,70 +1,110 @@
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    background-color: #fffaf0;
-    color: #333;
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #fff7e6, #e0a96d);
+  margin: 0;
+  padding: 0;
+  color: #4b2e05;
+  min-height: 100vh;
 }
 
-header{
-    text-align: center;
-    padding: 1em;
-    background-color: #f4d03f;
-    color: #333;
+header {
+  background: #f4a261;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
 }
 
-h1{
-    margin-top: 0.2em;
+header h1 {
+  margin: 0;
+  font-size: 2rem;
 }
 
-main{
-    max-width: 800px;
-    margin: auto;
-    padding: 1em;
+header p {
+  font-size: 1rem;
+  margin-top: 8px;
 }
 
-/* FORM SECTION styles */
-.form-section{
-    background-color: #f2f1ed;
-    padding: 1em;
-    border-radius: 8px;
-    margin-bottom: 1.5em;
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
 }
 
-label{
-    display: block;
-    margin-bottom: 0.5em;
+.form-section {
+  background: #fff3e0;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
 }
 
-/* DOUGH LIST styles */
-.dough-list ul{
-    list-style: none;
-    padding: 0;
+.form-section label {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
 }
 
-.dough-list li{
-    background-color: #f8f8f8;
-    padding: 0.8em;
-    border-radius: 8px;
-    margin-bottom: 0.5em;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+input,
+select {
+  padding: 5px;
+  margin-top: 4px;
+  width: 100%;
+  border: 1px solid #dca974;
+  border-radius: 5px;
 }
 
-button:hoover{
-    background-color: #d8b113;
+button {
+  padding: 8px 12px;
+  background: #e76f51;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+  transition: background 0.3s ease;
 }
 
-.controls{
-    margin-top: 1.5em;
+button:hover {
+  background: #ef3a0d;
 }
 
-#log{
-    background-color: #fffaf0;
-    padding: 0.8em;
-    margin-top: 0.5em;
-    border-radius: 8px;
-    font-family: monospace;
-    height: 150px;
-    overflow-y: auto;
+.dough-list {
+  background: #ffe8cc;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dough-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dough-list li {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.controls {
+  background: #f7d9c4;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+#log p {
+  margin: 5px 0;
+  padding: 5px;
+  background: #fff7e6;
+  border-left: 4px solid #e76f51;
+  border-radius: 4px;
 }
